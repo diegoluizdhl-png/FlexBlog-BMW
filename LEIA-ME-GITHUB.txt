@@ -1,0 +1,18 @@
+PUBLICAR O FLEXBLOG BMW NO GITHUB PAGES
+
+1. Extraia este ZIP.
+2. No GitHub, abra o repositório do trabalho.
+3. Envie os ARQUIVOS E A PASTA que estão dentro de FlexBlog_BMW_CORRIGIDO diretamente para a raiz do repositório.
+   A raiz deve mostrar: index.html, style_preto_cinza.css, README.md e img/.
+   NÃO envie uma pasta FlexBlog_BMW_CORRIGIDO dentro do repositório.
+4. Faça Commit changes.
+5. Abra Settings > Pages.
+6. Em Build and deployment, escolha Deploy from a branch.
+7. Selecione Branch: main e Folder: /(root), depois Save.
+8. Aguarde a publicação e abra o endereço indicado em Settings > Pages.
+
+IMPORTANTE:
+- O arquivo principal deve se chamar exatamente index.html.
+- O CSS deve se chamar exatamente style_preto_cinza.css.
+- A pasta img deve ficar ao lado do index.html e do CSS.
+- Não renomeie os arquivos bmw1.jpg até bmw5.jpg.

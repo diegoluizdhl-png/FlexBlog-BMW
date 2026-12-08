@@ -1,0 +1,93 @@
+/* Projeto acadêmico Flexbox - paleta preto, cinza e branco */
+:root {
+    --preto: #111111;
+    --grafite: #242424;
+    --cinza: #555555;
+    --cinza-claro: #eeeeee;
+    --branco: #ffffff;
+    --azul: #1686d9;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, li { margin: 0; padding: 0; }
+body { font-family: "Nunito", Helvetica, Arial, sans-serif; color: var(--grafite); background: var(--branco); }
+ul { list-style: none; }
+a { text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+.superinfo-bg { background: var(--preto); color: var(--branco); }
+.superinfo { max-width: 1100px; margin: 0 auto; padding: 10px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; font-size: .9rem; }
+.superinfo a { color: var(--branco); }
+.superinfo a:hover { color: #9bcfff; }
+
+.menu-bg { background: var(--grafite); }
+.menu { max-width: 1100px; margin: 0 auto; padding: 18px 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.menu a { color: var(--branco); }
+.menu-logo a { font-size: 2.1rem; font-weight: 800; letter-spacing: .12em; }
+.menu-nav ul { display: flex; flex-wrap: wrap; gap: 4px; }
+.menu-nav a { display: block; padding: 10px 12px; font-size: 1.05rem; border-radius: 3px; transition: background .2s, color .2s; }
+.menu-nav a:hover { background: var(--branco); color: var(--preto); }
+
+.hero { min-height: 390px; padding: 85px max(20px, calc((100% - 1100px) / 2)); color: var(--branco); background: linear-gradient(90deg, rgba(0,0,0,.92), rgba(0,0,0,.45)), url("img/bmw3.jpg") center 48% / cover no-repeat; }
+.hero-kicker { color: #bcbcbc; text-transform: uppercase; letter-spacing: .22em; font-weight: 700; margin-bottom: 16px; }
+.hero h1 { max-width: 780px; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.08; }
+.hero-text { margin: 18px 0 28px; max-width: 570px; font-size: 1.15rem; color: #e0e0e0; }
+.hero-link { display: inline-block; padding: 12px 22px; color: var(--branco); border: 1px solid var(--branco); font-weight: 700; transition: .2s; }
+.hero-link:hover { background: var(--branco); color: var(--preto); }
+
+.sobre { max-width: 1100px; margin: 0 auto; padding: 65px 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 22px; border-bottom: 1px solid #d5d5d5; }
+.sobre-info { flex: 2 1 280px; }
+.sobre-info h2, .produtos > h2, .preco-intro h2, .newsletter-info h2 { font-size: clamp(2rem, 4vw, 2.7rem); margin-bottom: 18px; color: var(--preto); }
+.sobre-info p { font-size: 1.08rem; line-height: 1.7; color: #626262; margin-bottom: 14px; }
+.sobre-img { flex: 1 1 210px; }
+.sobre-img img { width: 100%; height: 190px; object-fit: cover; border-radius: 3px; }
+
+.produtos { max-width: 1100px; margin: 65px auto; padding: 0 10px; }
+.produtos > h2 { margin-bottom: 32px; }
+.produtos-container { display: flex; flex-wrap: wrap; align-items: stretch; gap: 20px; }
+.produtos-item { flex: 1 1 250px; background: #f0f0f0; border-top: 7px solid var(--cinza); }
+.produtos-item h3 { padding: 18px 20px; font-size: 1.5rem; color: var(--preto); }
+.produtos-item img { width: 100%; height: 220px; object-fit: cover; }
+.produto-carros { border-color: #333333; }
+.produto-design { border-color: #777777; }
+.produto-inovacao { border-color: #aaaaaa; }
+
+.preco { background: var(--cinza-claro); padding: 60px max(10px, calc((100% - 1100px) / 2)); display: flex; flex-wrap: wrap; align-items: stretch; gap: 18px; }
+.preco-intro { flex: 1 1 100%; }
+.preco-intro p { color: #666; margin-top: -8px; }
+.preco-item { flex: 1 1 250px; border: 2px solid var(--branco); padding: 24px; background: var(--branco); display: flex; flex-direction: column; }
+.preco-item h3 { font-size: 1.8rem; color: var(--cinza); text-align: center; }
+.preco-item span { display: block; margin: 16px auto; font-size: 2.5rem; font-weight: 800; text-align: center; padding: 10px 0; width: 100%; border-top: 2px solid #e1e1e1; border-bottom: 2px solid #e1e1e1; }
+.preco-item ul { margin: 10px auto 22px; color: #666; line-height: 1.9; width: 100%; max-width: 260px; }
+.preco-item li::before { content: "✓"; color: #333; font-weight: 800; margin-right: 9px; }
+.preco-item a { display: block; margin-top: auto; padding: 12px; border: 2px solid var(--grafite); color: var(--grafite); text-align: center; text-transform: uppercase; font-weight: 800; transition: .2s; }
+.preco-item a:hover { background: var(--grafite); color: var(--branco); }
+
+.qualidade { max-width: 1100px; margin: 60px auto; padding: 0 10px; display: flex; flex-wrap: wrap; gap: 25px 18px; }
+.qualidade-item { flex: 1 1 300px; }
+.qualidade-item h3 { font-size: 1.7rem; color: #666; margin-bottom: 12px; }
+.qualidade-item h3::before { content: ""; display: inline-block; width: 7px; height: 25px; margin-right: 10px; vertical-align: -3px; background: var(--cinza); }
+.qualidade-item:nth-child(3n + 2) h3::before { background: #888; }
+.qualidade-item:nth-child(3n) h3::before { background: #b5b5b5; }
+.qualidade-item p { font-size: 1.05rem; line-height: 1.6; color: #666; }
+
+.newsletter { background: var(--cinza-claro); padding: 48px max(10px, calc((100% - 1100px) / 2)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 22px; }
+.newsletter-info { flex: 1 1 260px; }
+.newsletter-info h2 { margin-bottom: 8px; }
+.newsletter-info p { max-width: 420px; color: #666; line-height: 1.5; }
+.newsletter-button { display: inline-block; padding: 15px 28px; background: var(--grafite); color: var(--branco); font-weight: 800; text-transform: uppercase; }
+.newsletter-button:hover { background: var(--preto); }
+.footer { min-height: 130px; padding: 28px 15px; background: var(--preto); color: #ddd; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; text-align: center; }
+.footer p { font-size: 1rem; }
+.footer small { color: #aaa; }
+
+@media (max-width: 700px) {
+    .superinfo { justify-content: center; text-align: center; }
+    .menu { justify-content: center; }
+    .menu-nav ul { justify-content: center; }
+    .menu-nav a { padding: 8px; font-size: .98rem; }
+    .hero { min-height: 340px; padding-top: 70px; padding-bottom: 70px; }
+    .sobre { padding-top: 45px; padding-bottom: 45px; }
+    .sobre-img img { height: 220px; }
+    .preco { padding-top: 45px; padding-bottom: 45px; }
+}

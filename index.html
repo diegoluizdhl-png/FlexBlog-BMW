@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Projeto acadêmico de página institucional inspirado na identidade visual da BMW, desenvolvido com HTML, CSS e Flexbox.">
+    <title>BMW | Experiência e Inovação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_preto_cinza.css">
+</head>
+<body>
+    <div class="superinfo-bg">
+        <div class="superinfo">
+            <p>Projeto acadêmico • Design automotivo</p>
+            <a href="https://www.bmw.com.br/" target="_blank" rel="noopener noreferrer">Site oficial BMW</a>
+            <p>Inovação, desempenho e tecnologia</p>
+        </div>
+    </div>
+
+    <header class="menu-bg">
+        <div class="menu">
+            <div class="menu-logo"><a href="#inicio" aria-label="BMW - início">BMW</a></div>
+            <nav class="menu-nav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#produtos">Modelos</a></li>
+                    <li><a href="#preco">Experiências</a></li>
+                    <li><a href="#qualidade">Diferenciais</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <p class="hero-kicker">Prazer em dirigir</p>
+            <h1>Engenharia que inspira.<br>Design que impressiona.</h1>
+            <p class="hero-text">Uma apresentação conceitual da identidade visual e do universo BMW.</p>
+            <a class="hero-link" href="#sobre">Conheça a marca</a>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <div class="sobre-info">
+                <h2>Sobre a BMW</h2>
+                <p>A BMW é uma fabricante alemã reconhecida mundialmente por seus automóveis, motocicletas, tecnologia e engenharia. Sua identidade combina tradição, inovação, desempenho e atenção aos detalhes.</p>
+                <p>Este site é um projeto acadêmico desenvolvido para praticar estruturação HTML, estilização CSS e organização de elementos com Flexbox.</p>
+            </div>
+            <div class="sobre-img"><img src="img/bmw1.jpg" alt="Fachada ilustrativa de concessionária BMW em tons escuros"></div>
+            <div class="sobre-img"><img src="img/bmw2.jpg" alt="Entrada envidraçada de showroom BMW ilustrativo"></div>
+        </section>
+
+        <section class="produtos" id="produtos">
+            <h2>Universo BMW</h2>
+            <div class="produtos-container">
+                <article class="produtos-item produto-carros">
+                    <h3>Automóveis</h3>
+                    <img src="img/bmw3.jpg" alt="Fachada ilustrativa de showroom BMW à noite">
+                </article>
+                <article class="produtos-item produto-design">
+                    <h3>Design</h3>
+                    <img src="img/bmw4.jpg" alt="Fachada ilustrativa BMW com arquitetura moderna e vidro">
+                </article>
+                <article class="produtos-item produto-inovacao">
+                    <h3>Inovação</h3>
+                    <img src="img/bmw5.jpg" alt="Fachada ilustrativa de concessionária BMW com iluminação contemporânea">
+                </article>
+            </div>
+        </section>
+
+        <section class="preco" id="preco">
+            <div class="preco-intro">
+                <h2>Experiências</h2>
+                <p>Conheça diferentes aspectos que fazem parte do universo da marca.</p>
+            </div>
+            <article class="preco-item">
+                <h3>Performance</h3>
+                <span>01</span>
+                <ul>
+                    <li>Engenharia de precisão</li>
+                    <li>Desempenho e controle</li>
+                    <li>Experiência ao dirigir</li>
+                </ul>
+                <a href="https://www.bmw.com.br/" target="_blank" rel="noopener noreferrer">Explorar</a>
+            </article>
+            <article class="preco-item">
+                <h3>Tecnologia</h3>
+                <span>02</span>
+                <ul>
+                    <li>Conectividade</li>
+                    <li>Assistência ao motorista</li>
+                    <li>Soluções digitais</li>
+                </ul>
+                <a href="https://www.bmw.com.br/" target="_blank" rel="noopener noreferrer">Explorar</a>
+            </article>
+            <article class="preco-item">
+                <h3>Eletrificação</h3>
+                <span>03</span>
+                <ul>
+                    <li>Mobilidade elétrica</li>
+                    <li>Eficiência energética</li>
+                    <li>Novas possibilidades</li>
+                </ul>
+                <a href="https://www.bmw.com.br/" target="_blank" rel="noopener noreferrer">Explorar</a>
+            </article>
+        </section>
+
+        <section class="qualidade" id="qualidade">
+            <article class="qualidade-item"><h3>Design</h3><p>Linhas marcantes e atenção aos detalhes em cada projeto.</p></article>
+            <article class="qualidade-item"><h3>Inovação</h3><p>Pesquisa e desenvolvimento aplicados à mobilidade.</p></article>
+            <article class="qualidade-item"><h3>Desempenho</h3><p>Engenharia voltada à precisão e ao prazer de dirigir.</p></article>
+            <article class="qualidade-item"><h3>Conforto</h3><p>Acabamento e soluções pensadas para a experiência a bordo.</p></article>
+            <article class="qualidade-item"><h3>Tecnologia</h3><p>Recursos digitais e conectividade integrados ao veículo.</p></article>
+            <article class="qualidade-item"><h3>Sustentabilidade</h3><p>Iniciativas para uma mobilidade mais eficiente.</p></article>
+        </section>
+
+        <section class="newsletter">
+            <div class="newsletter-info">
+                <h2>Fique por dentro</h2>
+                <p>Acompanhe novidades e informações da marca no site oficial.</p>
+            </div>
+            <a class="newsletter-button" href="https://www.bmw.com.br/" target="_blank" rel="noopener noreferrer">Visitar BMW</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Projeto acadêmico Flexbox • Desenvolvido para fins educacionais.</p>
+        <small>Imagens ilustrativas geradas por IA. Este não é um site oficial da BMW.</small>
+    </footer>
+</body>
+</html>
